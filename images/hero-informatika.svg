@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 560">
+	<rect width="720" height="560" fill="#202b25"/>
+	<circle cx="365" cy="280" r="220" fill="none" stroke="#ffffff" stroke-opacity=".14"/>
+	<circle cx="365" cy="280" r="160" fill="none" stroke="#ffffff" stroke-opacity=".14"/>
+	<circle cx="560" cy="130" r="47" fill="#cbf36a"/>
+	<path d="M92 443c88-117 134-141 218-141s139 31 246 141" fill="none" stroke="#a68cf5" stroke-width="2" stroke-dasharray="5 9"/>
+	<rect x="139" y="146" width="443" height="270" rx="12" fill="#141c18" stroke="#ffffff" stroke-opacity=".28"/>
+	<path d="M139 190h443" stroke="#ffffff" stroke-opacity=".18"/>
+	<circle cx="166" cy="168" r="5" fill="#f29e8f"/>
+	<circle cx="184" cy="168" r="5" fill="#f6b88e"/>
+	<circle cx="202" cy="168" r="5" fill="#cbf36a"/>
+	<text x="169" y="239" fill="#a68cf5" font-family="monospace" font-size="18">const</text>
+	<text x="236" y="239" fill="#f1f3ed" font-family="monospace" font-size="18">ide =</text>
+	<text x="302" y="239" fill="#cbf36a" font-family="monospace" font-size="18">"berani";</text>
+	<text x="169" y="281" fill="#a68cf5" font-family="monospace" font-size="18">function</text>
+	<text x="265" y="281" fill="#f6b88e" font-family="monospace" font-size="18">ciptakan()</text>
+	<text x="169" y="323" fill="#85938a" font-family="monospace" font-size="18">return</text>
+	<text x="246" y="323" fill="#cbf36a" font-family="monospace" font-size="18">dampak;</text>
+	<rect x="174" y="357" width="11" height="21" fill="#cbf36a"/>
+	<rect x="74" y="92" width="111" height="36" rx="4" fill="#26342c" stroke="#ffffff" stroke-opacity=".3"/>
+	<text x="91" y="115" fill="#f1f3ed" font-family="monospace" font-size="12" letter-spacing="2">THINK / MAKE</text>
+	<rect x="465" y="444" width="175" height="37" rx="4" fill="#26342c" stroke="#ffffff" stroke-opacity=".3"/>
+	<text x="484" y="468" fill="#cbf36a" font-family="monospace" font-size="13" letter-spacing="2">IDE TO IMPACT</text>
+</svg>

@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 480">
+	<rect width="720" height="480" fill="#f1d0b9"/>
+	<path d="M0 48h720M0 96h720M0 144h720M0 192h720M0 240h720M0 288h720M0 336h720M0 384h720M0 432h720M48 0v480M96 0v480M144 0v480M192 0v480M240 0v480M288 0v480M336 0v480M384 0v480M432 0v480M480 0v480M528 0v480M576 0v480M624 0v480M672 0v480" stroke="#17211d" stroke-opacity=".08"/>
+	<path d="m166 150 193 75 182-103M166 150l74 191 119-116 130 134 52-237M359 225l-119 116" fill="none" stroke="#17211d" stroke-width="3"/>
+	<rect x="111" y="117" width="110" height="66" rx="8" fill="#ffffff" stroke="#17211d" stroke-width="3"/>
+	<text x="140" y="157" fill="#17211d" font-family="monospace" font-size="17">01 / PC</text>
+	<rect x="304" y="192" width="110" height="66" rx="8" fill="#cbf36a" stroke="#17211d" stroke-width="3"/>
+	<text x="333" y="232" fill="#17211d" font-family="monospace" font-size="17">02 / NET</text>
+	<rect x="486" y="89" width="110" height="66" rx="8" fill="#a68cf5" stroke="#17211d" stroke-width="3"/>
+	<text x="515" y="129" fill="#17211d" font-family="monospace" font-size="17">03 / SEC</text>
+	<rect x="185" y="308" width="110" height="66" rx="8" fill="#f6b88e" stroke="#17211d" stroke-width="3"/>
+	<text x="214" y="348" fill="#17211d" font-family="monospace" font-size="17">04 / DATA</text>
+	<rect x="468" y="307" width="110" height="66" rx="8" fill="#ffffff" stroke="#17211d" stroke-width="3"/>
+	<text x="497" y="347" fill="#17211d" font-family="monospace" font-size="17">05 / WEB</text>
+</svg>

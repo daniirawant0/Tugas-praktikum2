@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 480">
+	<rect width="720" height="480" fill="#b9a8f3"/>
+	<circle cx="606" cy="105" r="73" fill="#cbf36a"/>
+	<rect x="87" y="75" width="546" height="333" rx="13" fill="#f7f8f3" stroke="#17211d" stroke-width="4"/>
+	<path d="M87 128h546" stroke="#17211d" stroke-width="3"/>
+	<circle cx="114" cy="102" r="6" fill="#f29e8f"/>
+	<circle cx="135" cy="102" r="6" fill="#f6b88e"/>
+	<circle cx="156" cy="102" r="6" fill="#cbf36a"/>
+	<rect x="118" y="161" width="200" height="215" rx="8" fill="#222e27"/>
+	<text x="142" y="203" fill="#cbf36a" font-family="monospace" font-size="14">DESIGN FOR</text>
+	<text x="142" y="237" fill="#f7f8f3" font-family="sans-serif" font-size="23" font-weight="700">curiosity</text>
+	<rect x="142" y="262" width="130" height="8" rx="4" fill="#85938a"/>
+	<rect x="142" y="281" width="105" height="8" rx="4" fill="#85938a"/>
+	<rect x="142" y="319" width="105" height="32" rx="5" fill="#cbf36a"/>
+	<rect x="345" y="163" width="250" height="112" rx="8" fill="#f1d0b9"/>
+	<path d="M371 244c34-60 61-28 92-58s52 17 106-39" fill="none" stroke="#17211d" stroke-width="4"/>
+	<rect x="345" y="295" width="115" height="81" rx="8" fill="#d8f28e"/>
+	<rect x="480" y="295" width="115" height="81" rx="8" fill="#e8e2ff"/>
+</svg>

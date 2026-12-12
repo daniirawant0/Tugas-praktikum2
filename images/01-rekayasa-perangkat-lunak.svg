@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 480">
+	<rect width="720" height="480" fill="#222e27"/>
+	<circle cx="578" cy="111" r="96" fill="#cbf36a"/>
+	<circle cx="578" cy="111" r="132" fill="none" stroke="#ffffff" stroke-opacity=".2"/>
+	<rect x="82" y="91" width="494" height="300" rx="12" fill="#141c18" stroke="#ffffff" stroke-opacity=".3"/>
+	<path d="M82 143h494" stroke="#ffffff" stroke-opacity=".18"/>
+	<circle cx="111" cy="117" r="6" fill="#f29e8f"/>
+	<circle cx="132" cy="117" r="6" fill="#f6b88e"/>
+	<circle cx="153" cy="117" r="6" fill="#cbf36a"/>
+	<text x="111" y="190" fill="#a68cf5" font-family="monospace" font-size="18">function</text>
+	<text x="222" y="190" fill="#f1f3ed" font-family="monospace" font-size="18">buildProduct() {</text>
+	<text x="111" y="232" fill="#85938a" font-family="monospace" font-size="17">01</text>
+	<text x="151" y="232" fill="#cbf36a" font-family="monospace" font-size="17">listen(user);</text>
+	<text x="111" y="272" fill="#85938a" font-family="monospace" font-size="17">02</text>
+	<text x="151" y="272" fill="#f6b88e" font-family="monospace" font-size="17">design(solution);</text>
+	<text x="111" y="312" fill="#85938a" font-family="monospace" font-size="17">03</text>
+	<text x="151" y="312" fill="#cbf36a" font-family="monospace" font-size="17">test(repeat);</text>
+	<text x="111" y="352" fill="#f1f3ed" font-family="monospace" font-size="18">}</text>
+	<rect x="494" y="342" width="112" height="40" rx="4" fill="#a68cf5"/>
+	<text x="510" y="368" fill="#17211d" font-family="monospace" font-size="12" letter-spacing="1">SHIP IT ↗</text>
+</svg>

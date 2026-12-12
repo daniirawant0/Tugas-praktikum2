@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 480">
+	<rect width="720" height="480" fill="#202b25"/>
+	<path d="M0 375h720" stroke="#ffffff" stroke-opacity=".14"/>
+	<path d="M104 379v-82h114v82M501 379v-82h114v82M145 297v-46h114v46M458 297v-46h114v46" fill="none" stroke="#ffffff" stroke-opacity=".38" stroke-width="3"/>
+	<rect x="128" y="318" width="66" height="18" rx="4" fill="#a68cf5"/>
+	<rect x="128" y="346" width="66" height="18" rx="4" fill="#cbf36a"/>
+	<rect x="525" y="318" width="66" height="18" rx="4" fill="#f6b88e"/>
+	<rect x="525" y="346" width="66" height="18" rx="4" fill="#cbf36a"/>
+	<path d="M226 196c0-35 28-63 63-63 19 0 37 9 49 24 11-27 38-46 69-46 42 0 76 34 76 76 0 4 0 8-1 12 28 4 49 28 49 57 0 32-26 58-58 58H247c-32 0-58-26-58-58 0-27 16-50 37-60z" fill="#cbf36a" stroke="#17211d" stroke-width="4"/>
+	<text x="298" y="226" fill="#17211d" font-family="monospace" font-size="18" letter-spacing="2">CLOUD</text>
+	<path d="M360 241v71m-82 0h164M278 312v29m82-29v29m82-29v29" fill="none" stroke="#17211d" stroke-width="4"/>
+	<circle cx="278" cy="350" r="7" fill="#a68cf5"/>
+	<circle cx="360" cy="350" r="7" fill="#f6b88e"/>
+	<circle cx="442" cy="350" r="7" fill="#a68cf5"/>
+	<text x="269" y="430" fill="#f1f3ed" font-family="monospace" font-size="12" letter-spacing="3">COMPUTE / CONNECT / SCALE</text>
+</svg>
